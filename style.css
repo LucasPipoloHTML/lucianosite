@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Gradiente Roxo Profundo para o Preto */
+    background: radial-gradient(circle at top, #4b0082 0%, #000000 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+}
+
+/* Cabeçalho */
+.profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 2px solid #8a2be2;
+    padding: 5px;
+    background: #000;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.6); /* Brilho neon */
+}
+
+h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: #a020f0;
+    text-shadow: 0 0 10px #a020f0;
+}
+
+/* Botões Estilo Gamer */
+.links {
+    width: 100%;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(138, 43, 226, 0.3);
+    border-radius: 12px;
+    padding: 18px 25px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito de brilho ao passar o mouse */
+.card:hover {
+    background: rgba(138, 43, 226, 0.2);
+    transform: scale(1.05);
+    border-color: #a020f0;
+    box-shadow: 0 0 15px rgba(160, 32, 240, 0.4);
+}
+
+.card-content h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.card-content p {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+.icon-box {
+    font-size: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 0.7rem;
+    opacity: 0.4;
+}
+
+/* --- Estilo do Cabeçalho e Logo Girando --- */
+.profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo-wrapper {
+    position: relative;
+    display: inline-block;
+    /* Perspectiva para o efeito 3D se quisesse, mas vamos usar 2D */
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    
+    /* Vamos remover a borda neon antiga do CSS e usar as cores da logo real */
+    border: 3px solid #ffcc00; /* Dourado/Amarelo igual o da logo real */
+    padding: 0; /* Remove padding para não cortar a logo real */
+    background: transparent; /* A logo já tem fundo roxo */
+    
+    box-shadow: 0 0 25px rgba(255, 204, 0, 0.4); /* Brilho dourado suave ao invés de roxo */
+    
+    object-fit: cover; /* Garante que a imagem preencha o círculo */
+    
+    /* --- A MÁGICA DA ANIMAÇÃO AQUI --- */
+    animation: giraLogo 10s linear infinite; /* Nome, Tempo, Tipo de Movimento, Repetição */
+}
+
+/* Definição da animação 'giraLogo' */
+@keyframes giraLogo {
+    from {
+        transform: rotate(0deg); /* Começa em 0 graus */
+    }
+    to {
+        transform: rotate(360deg); /* Gira uma volta completa */
+    }
+}
+
+/* --- Ajuste opcional para o nome --- */
+h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: #ffcc00; /* Mudei o highlight para amarelo dourado para combinar com a logo real */
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.6);
+}
